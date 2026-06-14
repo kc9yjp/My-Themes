@@ -1,0 +1,26 @@
+name: Aether
+accent: "#575d68"
+cursor: "#575d68"
+background: "#DDD8DB"
+foreground: "#28261A"
+details: darker
+
+terminal_colors:
+  normal:
+    black:   "#DDD8DB"
+    red:     "#f40400"
+    green:   "#266d12"
+    yellow:  "#635600"
+    blue:    "#575d68"
+    magenta: "#8e4771"
+    cyan:    "#4E5151"
+    white:   "#28261A"
+  bright:
+    black:   "#726c70"
+    red:     "#c30300"
+    green:   "#2d570c"
+    yellow:  "#635900"
+    blue:    "#797f8e"
+    magenta: "#811258"
+    cyan:    "#6f7373"
+    white:   "#474534"
